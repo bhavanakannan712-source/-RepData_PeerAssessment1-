@@ -44,7 +44,7 @@ steps_per_day <- aggregate(steps ~ date, activity, sum, na.rm = TRUE)
 hist(steps_per_day$steps, main = "Total Steps per Day", xlab = "Steps")
 ```
 
-![](PA1_files/figure-html/unnamed-chunk-2-1.png)<!-- -->
+![](unnamed-chunk-2-1.png)<!-- -->
 
 ```r
 mean(steps_per_day$steps)
@@ -70,17 +70,17 @@ avg_interval <- aggregate(steps ~ interval, activity, mean, na.rm = TRUE)
 plot(avg_interval$interval, avg_interval$steps, type = "l", xlab = "Interval", ylab = "Average Steps")
 ```
 
-![](PA1_files/figure-html/unnamed-chunk-3-1.png)<!-- -->
+![](unnamed-chunk-3-1.png)<!-- -->
 
 ```r
 avg_interval[which.max(avg_interval$steps), ]
-```
 
-```
+
+
 ##     interval    steps
 ## 104      835 206.1698
 ```
-```
+
 
 
 
